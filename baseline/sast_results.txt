@@ -1,0 +1,18 @@
+SAST Analysis Results (KLEE)
+
+Detected Vulnerabilities:
+1. SQL Injection (partial detection via unsafe string handling)
+2. Sensitive Data Exposure (logging issue)
+
+Not Detected:
+1. Insecure Direct Object Reference (IDOR)
+2. Authentication flaw
+3. Missing rate limiting
+
+Summary:
+Total vulnerabilities detected: 2 / 5
+
+Remarks:
+- Detection limited to code-level patterns
+- No understanding of system context or design
+- No support for early-stage analysis or traceability

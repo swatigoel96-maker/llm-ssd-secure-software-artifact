@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "test_id": "TC1",
+      "vulnerability": "SQL Injection",
+      "status_vulnerable_code": "Detected",
+      "status_secure_code": "Prevented"
+    },
+    {
+      "test_id": "TC2",
+      "vulnerability": "IDOR",
+      "status_vulnerable_code": "Detected",
+      "status_secure_code": "Prevented"
+    },
+    {
+      "test_id": "TC3",
+      "vulnerability": "Brute Force",
+      "status_vulnerable_code": "Detected",
+      "status_secure_code": "Prevented"
+    },
+    {
+      "test_id": "TC4",
+      "vulnerability": "Session Attack",
+      "status_vulnerable_code": "Detected",
+      "status_secure_code": "Prevented"
+    },
+    {
+      "test_id": "TC5",
+      "vulnerability": "Sensitive Data Exposure",
+      "status_vulnerable_code": "Detected",
+      "status_secure_code": "Prevented"
+    }
+  ],
+  "summary": {
+    "total_tests": 5,
+    "detected_in_vulnerable": 5,
+    "prevented_in_secure": 5,
+    "coverage": "100%"
+  }
+}

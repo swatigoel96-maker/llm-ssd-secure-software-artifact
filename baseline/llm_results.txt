@@ -1,0 +1,19 @@
+LLM-Based Code Analysis Results
+
+Detected Vulnerabilities:
+1. SQL Injection
+2. Sensitive Data Exposure
+3. Authentication issue (partial)
+
+Not Detected:
+1. Insecure Direct Object Reference (IDOR)
+2. Missing rate limiting
+
+Summary:
+Total vulnerabilities detected: 3 / 5
+
+Remarks:
+- Improved detection over SAST due to semantic reasoning
+- Limited to code-level context
+- Cannot analyze architecture or requirements
+- No lifecycle integration or traceability

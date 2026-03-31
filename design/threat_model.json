@@ -1,0 +1,39 @@
+{
+  "threats": [
+    {
+      "id": "T1",
+      "name": "SQL Injection",
+      "location": "API to Database",
+      "risk": "High",
+      "related_requirement": "SR1"
+    },
+    {
+      "id": "T2",
+      "name": "Insecure Direct Object Reference (IDOR)",
+      "location": "Order Access API",
+      "risk": "High",
+      "related_requirement": "SR3"
+    },
+    {
+      "id": "T3",
+      "name": "Authentication Bypass",
+      "location": "Session Handling",
+      "risk": "Medium",
+      "related_requirement": "SR2"
+    },
+    {
+      "id": "T4",
+      "name": "Sensitive Data Exposure",
+      "location": "Logging Mechanism",
+      "risk": "Low",
+      "related_requirement": "SR5"
+    },
+    {
+      "id": "T5",
+      "name": "Brute Force Attack",
+      "location": "Login Endpoint",
+      "risk": "Medium",
+      "related_requirement": "SR4"
+    }
+  ]
+}

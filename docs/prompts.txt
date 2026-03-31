@@ -1,0 +1,32 @@
+Prompt 1: Requirements Analysis
+--------------------------------
+Analyze the following system requirements and identify potential security issues. 
+Generate structured security requirements and map them to relevant CWE categories.
+
+Input:
+FR1: User login
+FR2: Access orders
+FR3: Checkout system
+NFR: System should be secure
+
+
+Prompt 2: Design-Level Threat Modeling
+-------------------------------------
+Given the system architecture, identify potential threats and vulnerabilities.
+Provide a structured threat model with risk levels and mitigation strategies.
+
+Input:
+User → API → Backend → Database
+
+
+Prompt 3: Secure Code Analysis
+-----------------------------
+Analyze the following C code and identify vulnerabilities. Suggest secure fixes and explain the reasoning.
+
+Prompt 4: Test Case Generation
+-----------------------------
+Generate adversarial test cases for the identified vulnerabilities, including SQL injection, IDOR, and authentication attacks.
+
+Prompt 5: Vulnerability Prediction
+---------------------------------
+Based on system design and defect patterns, predict potential future vulnerabilities and assign confidence scores.

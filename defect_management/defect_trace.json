@@ -1,0 +1,64 @@
+{
+  "defects": [
+    {
+      "id": "D1",
+      "vulnerability": "SQL Injection",
+      "cwe": "CWE-89",
+      "trace": {
+        "requirement": "Missing input validation (SR1 not enforced)",
+        "design": "Unsafe API-to-database interaction",
+        "code": "Use of sprintf for query construction",
+        "test": "SQL injection payload (' OR '1'='1) detected vulnerability"
+      },
+      "root_cause": "Lack of input validation and unsafe query construction"
+    },
+    {
+      "id": "D2",
+      "vulnerability": "Authentication Flaw",
+      "cwe": "CWE-287",
+      "trace": {
+        "requirement": "Session validation not specified",
+        "design": "Missing authentication boundary",
+        "code": "No authentication checks implemented",
+        "test": "Login bypass observed"
+      },
+      "root_cause": "Improper authentication design and missing validation"
+    },
+    {
+      "id": "D3",
+      "vulnerability": "Insecure Direct Object Reference (IDOR)",
+      "cwe": "CWE-639",
+      "trace": {
+        "requirement": "Authorization requirement missing (SR3)",
+        "design": "No ownership validation in API",
+        "code": "Direct access to order without checks",
+        "test": "Unauthorized order access detected"
+      },
+      "root_cause": "Missing authorization checks"
+    },
+    {
+      "id": "D4",
+      "vulnerability": "Sensitive Data Exposure",
+      "cwe": "CWE-532",
+      "trace": {
+        "requirement": "Logging constraints not defined",
+        "design": "Insecure logging mechanism",
+        "code": "Password logged in plaintext",
+        "test": "Sensitive data found in logs"
+      },
+      "root_cause": "Improper logging practices"
+    },
+    {
+      "id": "D5",
+      "vulnerability": "Brute Force Attack",
+      "cwe": "CWE-307",
+      "trace": {
+        "requirement": "Rate limiting not specified",
+        "design": "No throttling mechanism",
+        "code": "Unlimited login attempts allowed",
+        "test": "Multiple login attempts not restricted"
+      },
+      "root_cause": "Missing rate limiting controls"
+    }
+  ]
+}

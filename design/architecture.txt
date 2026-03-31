@@ -1,0 +1,8 @@
+System Architecture:
+
+User → API Gateway → Backend Service → Database
+
+Trust Boundaries:
+- External user input boundary
+- API to backend communication boundary
+- Backend to database interaction boundary

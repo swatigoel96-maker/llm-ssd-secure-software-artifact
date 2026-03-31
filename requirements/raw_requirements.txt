@@ -1,0 +1,4 @@
+FR1: The system shall allow users to log in using username and password.
+FR2: The system shall allow users to access their orders.
+FR3: The system shall process checkout transactions.
+NFR1: The system should be secure.

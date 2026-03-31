@@ -1,0 +1,32 @@
+{
+  "security_requirements": [
+    {
+      "id": "SR1",
+      "description": "Validate and sanitize all user inputs",
+      "cwe": "CWE-89"
+    },
+    {
+      "id": "SR2",
+      "description": "Enforce secure session management",
+      "cwe": "CWE-287"
+    },
+    {
+      "id": "SR3",
+      "description": "Enforce authorization checks for order access",
+      "cwe": "CWE-639"
+    },
+    {
+      "id": "SR4",
+      "description": "Implement rate limiting for login attempts",
+      "cwe": "CWE-307"
+    },
+    {
+      "id": "SR5",
+      "description": "Avoid logging sensitive information",
+      "cwe": "CWE-532"
+    }
+  ],
+  "ambiguities": [
+    "The requirement 'system should be secure' is underspecified"
+  ]
+}

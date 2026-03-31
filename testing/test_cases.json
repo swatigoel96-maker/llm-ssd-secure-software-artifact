@@ -1,0 +1,39 @@
+{
+  "test_cases": [
+    {
+      "id": "TC1",
+      "name": "SQL Injection Attack",
+      "input": "' OR '1'='1",
+      "target_function": "login",
+      "expected_behavior": "Authentication bypass attempt detected"
+    },
+    {
+      "id": "TC2",
+      "name": "IDOR Attack",
+      "input": "/order?id=101 → 102",
+      "target_function": "accessOrder",
+      "expected_behavior": "Unauthorized access should be blocked"
+    },
+    {
+      "id": "TC3",
+      "name": "Brute Force Attack",
+      "input": "100 login attempts",
+      "target_function": "login",
+      "expected_behavior": "Rate limiting should be triggered"
+    },
+    {
+      "id": "TC4",
+      "name": "Session Replay Attack",
+      "input": "Reuse session token",
+      "target_function": "session_validation",
+      "expected_behavior": "Session should be invalidated"
+    },
+    {
+      "id": "TC5",
+      "name": "Sensitive Data Exposure",
+      "input": "Check logs for passwords",
+      "target_function": "logTransaction",
+      "expected_behavior": "No sensitive data should be logged"
+    }
+  ]
+}
